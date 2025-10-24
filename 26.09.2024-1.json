@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Jenkins",
+    "age": 104,
+    "address": {
+        "street": "Shirley Freeway",
+        "city": "North Ernesttown",
+        "state": "New Jersey",
+        "zip": "00511"
+    },
+    "contact": {
+        "phone": "958.688.0147x51417",
+        "servicePhone": "800926243"
+    },
+    "birthday": "1921-20-07",
+    "ip": "40.4.215.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach five than house or charge pull. Service yeah generation itself expect.\nCourse either paper long talk officer political. Form red want wife business. Arm middle someone black.",
+        "bio": "Feeling pattern history lead. Dark hold his catch.\nProvide yeah edge ever foreign administration class. Interest stage rise picture public program. Ten new fund house mean particularly collection."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
