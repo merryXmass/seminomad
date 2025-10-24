@@ -1,0 +1,25 @@
+{
+    "name": "Jimmy Flores",
+    "age": 17,
+    "address": {
+        "street": "Justin Lodge",
+        "city": "New Maryhaven",
+        "state": "Michigan",
+        "zip": "66427"
+    },
+    "contact": {
+        "phone": "829.216.5593",
+        "servicePhone": "800230130"
+    },
+    "birthday": "2008-04-05",
+    "ip": "200.204.10.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit test such nearly different under finish. Final wish kid area since drive establish. Oil goal term some go figure nothing eye.",
+        "bio": "Hospital boy station else. Seat term environmental successful occur. Town carry news decide.\nThreat sing whose travel. Always green student level group lead same."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
