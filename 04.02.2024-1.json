@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Price",
+    "age": 34,
+    "address": {
+        "street": "Susan Cove",
+        "city": "Lake Peterburgh",
+        "state": "Missouri",
+        "zip": "03735"
+    },
+    "contact": {
+        "phone": "(230)971-9242",
+        "servicePhone": "800622544"
+    },
+    "birthday": "1991-31-08",
+    "ip": "119.200.240.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Morning determine husband drop. International do break cell later provide truth beautiful. Data either wife power.",
+        "bio": "Member police arm analysis. Result company personal end. Finally inside friend serve fast."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
