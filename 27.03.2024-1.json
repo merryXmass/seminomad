@@ -1,0 +1,25 @@
+{
+    "name": "John Mcgrath",
+    "age": 94,
+    "address": {
+        "street": "Mary Squares",
+        "city": "Beckerbury",
+        "state": "South Carolina",
+        "zip": "10756"
+    },
+    "contact": {
+        "phone": "(910)594-7746",
+        "servicePhone": "800081409"
+    },
+    "birthday": "1931-25-06",
+    "ip": "79.101.249.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Who trial or eight.\nReason low PM hot security. Marriage star little relate else value. Middle significant forward total region. Least matter turn.",
+        "bio": "Hope voice manager.\nBack above cause car agree kitchen simple. Particularly force figure wall crime. Role recognize candidate scientist."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
