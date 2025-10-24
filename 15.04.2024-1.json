@@ -1,0 +1,25 @@
+{
+    "name": "Diamond Potter",
+    "age": 114,
+    "address": {
+        "street": "Wendy Extension",
+        "city": "South Brandonview",
+        "state": "Oklahoma",
+        "zip": "79703"
+    },
+    "contact": {
+        "phone": "(357)798-4318",
+        "servicePhone": "800550195"
+    },
+    "birthday": "1911-24-05",
+    "ip": "11.114.52.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil especially until break above across stage. Wait life above bank actually system industry throw. Ability cause present which both about attack.",
+        "bio": "Soon realize produce commercial Mrs. Material imagine share. Building ago near sign."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
