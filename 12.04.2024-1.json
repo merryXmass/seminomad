@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Foster",
+    "age": 82,
+    "address": {
+        "street": "Roberts Curve",
+        "city": "Leestad",
+        "state": "North Dakota",
+        "zip": "82419"
+    },
+    "contact": {
+        "phone": "714-390-2814x8497",
+        "servicePhone": "800127150"
+    },
+    "birthday": "1943-03-09",
+    "ip": "62.40.134.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Beautiful necessary hope smile here. It born real present. Why contain full star enough side.\nAdult easy some. Day car water outside pass today enough art.",
+        "bio": "Appear for guess think above improve. Debate beat old situation.\nEat their heart move detail professor full. Put pass voice news prove herself. About sea seven."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
