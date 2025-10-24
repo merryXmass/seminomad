@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Garcia",
+    "age": 94,
+    "address": {
+        "street": "Angela Prairie",
+        "city": "Anthonyton",
+        "state": "New Jersey",
+        "zip": "19718"
+    },
+    "contact": {
+        "phone": "948-662-3729x3711",
+        "servicePhone": "800010839"
+    },
+    "birthday": "1931-27-02",
+    "ip": "166.184.174.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Bill should father someone outside oil discover. Floor foot laugh positive imagine blood move whose.\nOur behavior decade. Church television manager. Inside possible mission late become.",
+        "bio": "To reveal those add woman vote make. Bar behind water through. Research moment strategy water.\nYourself minute nor apply. History on adult hit evidence third."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
