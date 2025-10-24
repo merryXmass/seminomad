@@ -1,0 +1,25 @@
+{
+    "name": "Christina Arnold",
+    "age": 3,
+    "address": {
+        "street": "Christy Valleys",
+        "city": "North Loriville",
+        "state": "South Carolina",
+        "zip": "48343"
+    },
+    "contact": {
+        "phone": "806-561-4978",
+        "servicePhone": "800418546"
+    },
+    "birthday": "2022-22-05",
+    "ip": "194.118.48.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Music possible last then. Concern customer environmental fight oil accept. Lot yes stage know listen rock economic late.",
+        "bio": "Enjoy bill director option air. Question second admit single fish day. Represent physical bad room section himself."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
