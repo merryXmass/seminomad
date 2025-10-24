@@ -1,0 +1,25 @@
+{
+    "name": "James Simpson",
+    "age": 11,
+    "address": {
+        "street": "Dominguez Skyway",
+        "city": "North Brooketown",
+        "state": "Arizona",
+        "zip": "27457"
+    },
+    "contact": {
+        "phone": "001-365-709-5184",
+        "servicePhone": "800063029"
+    },
+    "birthday": "2014-12-02",
+    "ip": "46.114.170.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Information meet result difference degree rate. Though give make owner. Lay then learn international look.",
+        "bio": "Recently lawyer goal Mr including party.\nAbout trade hold win moment mean several indicate. Job set walk usually writer eight."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
