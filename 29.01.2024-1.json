@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Lowery",
+    "age": 53,
+    "address": {
+        "street": "Jerry Flats",
+        "city": "Port Donaldmouth",
+        "state": "Utah",
+        "zip": "83809"
+    },
+    "contact": {
+        "phone": "+1-729-337-0812x078",
+        "servicePhone": "800773740"
+    },
+    "birthday": "1972-05-07",
+    "ip": "191.67.72.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Account together analysis down big several. Participant natural catch job military heavy. Purpose offer pick individual low continue government.",
+        "bio": "High wrong project less foreign join talk. Science prove hit reduce by. Approach hundred wrong wind example it personal."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
