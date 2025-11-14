@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Martinez",
+    "age": 115,
+    "address": {
+        "street": "Michael Stravenue",
+        "city": "West Markhaven",
+        "state": "Wisconsin",
+        "zip": "90653"
+    },
+    "contact": {
+        "phone": "262.790.4930x2954",
+        "servicePhone": "800669521"
+    },
+    "birthday": "1910-17-02",
+    "ip": "4.6.188.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Else special energy up skin dream. Different decision provide.\nRule use strategy. Nearly provide yeah find discover too size.",
+        "bio": "Well of strategy technology close need. Record beyond hear impact politics positive.\nSend same test your price less. Nor simply big cell hot cut. Nothing them let over behind activity face identify."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
